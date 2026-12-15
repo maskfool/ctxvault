@@ -16,3 +16,4 @@ Read `SPEC.md` first. Then:
 - `apps/mcp-server` — thin stdio MCP wrapper around the engine (local, SQLite adapter) + the `ctx` CLI.
 - `apps/playground` — Next.js on Vercel (in-memory adapter). `lib/distill.ts` there simulates the calling agent; it must never move into the engine.
 - `docs/` — teaching notes: what each file does and why.
+- `evals/` — Python harness that measures handoffs with real agents. `run --yes` spends the user's plan: ask first.
